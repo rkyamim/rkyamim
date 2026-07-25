@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Yamim 👋
 
-<!--
-**rkyamim/rkyamim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer & App Developer
 
-Here are some ideas to get you started:
+I build modern websites with **PHP** and **WordPress**, and make Android app using **Sketchware**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- Web Developer
+- App Developer
+- PHP Developer
+- WordPress Website Developer
+- Always learning new technologies
+
+---
+
+## 🛠️ Skills
+
+### Web Development
+- PHP
+- WordPress
+- HTML5
+- CSS3
+- JavaScript
+- MySQL
+
+### Android Development
+- Sketchware
+- Java
+- Firebase
+- MySQL
+
+### Tools
+- GitHub
+- VS Code
+- Google Antigravity
+- Gemini
+- Claude
+- ChatGPT
+- Sketchware Pro
+- Android Studio (Basic)
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/rkyamim
+- Email: rkyamim@gmail.com
+
+---
+
+<p align="center">
+Thanks for visiting my profile! ⭐
+</p>
